@@ -1,0 +1,6 @@
+{
+  "pack": {
+    "pack_format": 88,
+    "description": "Core functions that keep bacon running"
+  }
+}
